@@ -22,21 +22,21 @@ npm run dev
 
 ### 1. Halaman Dashboard
 **Desktop**
-![Dashboard Desktop](docs/screenshots/desktop-dashboard.png)
+![Dashboard Desktop](screenshoot/desktop-dashboard%20%28week4%29.png)
 
 **Mobile**
-![Dashboard Mobile](docs/screenshots/mobile-dashboard.png)
+![Dashboard Mobile](screenshoot/mobile-dashboard%20%28week4%29.png)
 
 ### 2. Halaman Daftar Tugas (Tabel Data)
 **Desktop**
-![Daftar Tugas Desktop](docs/screenshots/desktop-daftar.png)
+![Daftar Tugas Desktop](screenshoot/desktop-daftar%20%28week4%29.png)
 
 **Mobile**
-![Daftar Tugas Mobile](docs/screenshots/mobile-daftar.png)
+![Daftar Tugas Mobile](screenshoot/mobile-daftar%20%28week4%29.png)
 
 ### 3. Halaman Tambah Tugas (Form)
 **Desktop**
-![Tambah Tugas Desktop](docs/screenshots/desktop-tambah.png)
+![Tambah Tugas Desktop](screenshoot/desktop-tambah%20%28week4%29.png)
 
 **Mobile**
-![Tambah Tugas Mobile](docs/screenshots/mobile-tambah.png)
+![Tambah Tugas Mobile](screenshoot/mobile-tambah%20%28week4%29.png)
